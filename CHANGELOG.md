@@ -11,6 +11,7 @@
 - Update motherduck example
 - Add supabase example (#53)
 - Update oracle example (#55)
+- Add db2 example (#57)
 
 ### ⚙️ Miscellaneous Tasks
 
